@@ -8,9 +8,7 @@ import java.io.IOException;
 import java.util.List;
 
 public class EntityHelper {
-    private static final String jsonPath =
-            "C:\\Users\\psvim\\IdeaProjects\\ParaBank\\src\\test\\resources\\data\\Parabank.json";
-
+    public static ConfigReader config = new ConfigReader();
     /*
      * READ JSON
      */
@@ -23,7 +21,7 @@ public class EntityHelper {
         try {
 
             dataList = obj.readValue(
-                    new File(jsonPath),
+                    new File(config.getProperty("jsonPath")),
                     new TypeReference<List<ParabankData>>() {}
             );
 
@@ -44,7 +42,7 @@ public class EntityHelper {
         try {
 
             obj.writerWithDefaultPrettyPrinter()
-                    .writeValue(new File(jsonPath), dataList);
+                    .writeValue(new File(config.getProperty("jsonPath")), dataList);
 
         } catch (IOException e) {
             throw new RuntimeException(e);
@@ -95,5 +93,4 @@ public class EntityHelper {
                 .filter(a -> a.getAccountType().equals(accountType))
                 .findFirst()
                 .orElse(null);
-    }
-}
+    }}
