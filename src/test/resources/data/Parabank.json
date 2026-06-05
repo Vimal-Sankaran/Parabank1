@@ -1,52 +1,64 @@
-[
-  {
-    "id": "TC01",
-    "customer": {
-      "firstName": "John",
-      "lastName": "Smith",
-      "address": "12, Anna Street",
-      "city": "Chennai",
-      "state": "TN",
-      "zipCode": "600001",
-      "phoneNumber": "9876543210",
-      "ssn": "123456789"
-    },
-    "credentials": {
-      "username": "john_demo",
-      "password": "demo123"
-    },
-    "accounts": [
-      {
-        "accountNumber": "",
-        "accountType": "",
-        "balance": "",
-        "availableBalance": ""
-      }
-    ]
+[ {
+  "id" : "TC01",
+  "customer" : {
+    "firstName" : "John",
+    "lastName" : "Smith",
+    "address" : "12, Anna Street",
+    "city" : "Chennai",
+    "state" : "TN",
+    "zipCode" : "600001",
+    "phoneNumber" : "9876543210",
+    "ssn" : "123456789"
   },
+  "credentials" : {
+    "username" : "john_demo",
+    "password" : "demo123"
+  },
+  "accounts" : [ ]
+},
   {
-    "id": "TC02",
-    "customer": {
-      "firstName": "Vijay",
-      "lastName": "Kumar",
-      "address": "5, MG Road",
-      "city": "Bangalore",
-      "state": "KA",
-      "zipCode": "560001",
-      "phoneNumber": "9123456780",
-      "ssn": "987654321"
-    },
-    "credentials": {
-      "username": "vijay_demo",
-      "password": "demo123"
-    },
-    "accounts": [
-      {
-        "accountNumber": "",
-        "accountType": "",
-        "balance": "",
-        "availableBalance": ""
-      }
-    ]
-  }
-]
+  "id" : "TC02",
+  "customer" : {
+    "firstName" : "Vijay",
+    "lastName" : "Kumar",
+    "address" : "5, MG Road",
+    "city" : "Bangalore",
+    "state" : "KA",
+    "zipCode" : "560001",
+    "phoneNumber" : "9123456780",
+    "ssn" : "987654321"
+  },
+  "credentials" : {
+    "username" : "vijay_demo22",
+    "password" : "demo123"
+  },
+  "accounts" : [ {
+    "accountNumber" : "15009",
+    "accountType" : "SAVINGS",
+    "balance" : "$123.00",
+    "availableBalance" : ""
+  } ]
+},
+  {
+  "id" : "TC03",
+  "customer" : {
+    "firstName" : "",
+    "lastName" : null,
+    "address" : "",
+    "city" : "",
+    "state" : "",
+    "zipCode" : "",
+    "phoneNumber" : "",
+    "ssn" : null
+  },
+  "credentials" : {
+    "username" : "vijay_demo4",
+    "password" : "demo123"
+  },
+  "accounts" : [ {
+    "accountNumber" : "15009",
+    "accountType" : "SAVINGS",
+    "balance" : "$123.00",
+    "availableBalance" : ""
+  } ]
+} ]
